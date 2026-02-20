@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+supabase
+python-dotenv
+pandas
+numpy
+xgboost
+scikit-learn
+pydantic
+pytest
+httpx
